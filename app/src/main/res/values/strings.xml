@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Emergency </string>
+    <string name="child">Child Rescue</string>
+    <string name="fire">Fire Truck</string>
+    <string name="police">Police</string>
+    <string name="exit">Exit?</string>
+    <string name="ambulance">Ambulance</string>
+    <string name="cybercrimes">Cybercrimes</string>
+    <string name="water">Water</string>
+    <string name="do_you_want_to_exit">Do you want to exit?</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+
+</resources>

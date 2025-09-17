@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">طوارئ </string>
+    <string name="child">نجدة الطفل</string>
+    <string name="fire">مطافي</string>
+    <string name="police">شرطة</string>
+    <string name="exit">خروج?</string>
+    <string name="ambulance">اسعاف</string>
+    <string name="cybercrimes">الجرائم الإلكترونية</string>
+    <string name="water">طوارئ المياه</string>
+    <string name="do_you_want_to_exit">هل تريد الخروج؟</string>
+    <string name="ok">نعم</string>
+    <string name="cancel">الغاء</string>
+
+
+</resources>
